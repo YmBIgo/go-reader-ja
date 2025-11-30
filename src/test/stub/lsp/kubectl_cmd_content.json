@@ -1,0 +1,11 @@
+[
+    {
+        "line": 93,
+        "character": 5,
+        "queryLine": 93,
+        "queryCharacter": 0,
+        "functionName": "defaultConfigFlags",
+        "firstLine": "func defaultConfigFlags() *genericclioptions.ConfigFlags {",
+        "functionContent": "func defaultConfigFlags() *genericclioptions.ConfigFlags {\n\treturn genericclioptions.NewConfigFlags(true).WithDeprecatedPasswordFlag().WithDiscoveryBurst(300).WithDiscoveryQPS(50.0)\n}"
+    }
+]
